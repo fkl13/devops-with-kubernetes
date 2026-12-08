@@ -1,8 +1,6 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  labels:
-    app: log-output
   name: log-output
 spec:
   replicas: 1
@@ -15,6 +13,6 @@ spec:
         app: log-output
     spec:
       containers:
-        - image: fkl13/log-output:latest
+        - image: fkl13/log-output:1.0
           name: log-output
           imagePullPolicy: IfNotPresent

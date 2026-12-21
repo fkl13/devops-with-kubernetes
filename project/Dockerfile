@@ -5,6 +5,7 @@ WORKDIR /app
 COPY go.mod ./
 
 COPY *.go ./
+COPY templates ./templates/
 RUN CGO_ENABLED=0 go build -o todo_app .
 
 
